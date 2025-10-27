@@ -4,8 +4,6 @@ description: This section provides the course description and information on goa
   prerequisites, related courses, required Texts, recommended texts, examinations,
   recitations, MATLAB?, homework, grading, recommended citation, and a calendar of
   lecture topics.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus

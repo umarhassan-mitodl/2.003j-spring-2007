@@ -5,8 +5,6 @@ description: 'This resource contains a problem set with problems: Two-link Pendu
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/bfbe630c6300560f1a37fc89da120515_problemset6.pdf
 file_size: 123850
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

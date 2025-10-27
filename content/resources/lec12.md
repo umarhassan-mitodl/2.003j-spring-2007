@@ -6,8 +6,6 @@ description: This resource contains lecture notes on 2-D motion of rigid bodies,
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/b4926f6a6ca2b18b93751c709ea3d6d6_lec12.pdf
 file_size: 297889
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

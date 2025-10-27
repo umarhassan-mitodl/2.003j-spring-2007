@@ -2,8 +2,6 @@
 content_type: page
 description: This section includes the lecture notes, prepared by Bryan Owens and
   Frederick Jao.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

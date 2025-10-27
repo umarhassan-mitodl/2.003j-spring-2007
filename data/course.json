@@ -34,7 +34,6 @@
     "website": "2-003j-dynamics-and-control-i-spring-2007"
   },
   "course_title": "Dynamics and Control I",
-  "hide_download": true,
   "course_description": "Introduction to the dynamics and vibrations of lumped-parameter models of mechanical systems. Kinematics. Force-momentum formulation for systems of particles and rigid bodies in planar motion. Work-energy concepts. Virtual displacements and virtual work. Lagrange's equations for systems of particles and rigid bodies in planar motion. Linearization of equations of motion. Linear stability analysis of mechanical systems. Free and forced vibration of linear multi-degree of freedom models of mechanical systems; matrix eigenvalue problems. Introduction to numerical methods and MATLAB\u00ae to solve dynamics and vibrations problems.\n",
   "department_numbers": [
     "2",
@@ -46,7 +45,6 @@
     "content": "92fc6812-cbfd-94a7-e054-1608251c39d3",
     "website": "2-003j-dynamics-and-control-i-spring-2007"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets",
     "Exams",

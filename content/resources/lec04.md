@@ -5,8 +5,6 @@ description: 'This resource contains lecture notes on systems of particles: angu
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/f624f0292a89d7d7fe1a66f0d2551eb5_lec04.pdf
 file_size: 164984
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

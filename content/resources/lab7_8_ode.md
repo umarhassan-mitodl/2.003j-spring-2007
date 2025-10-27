@@ -5,8 +5,6 @@ description: This resource contains lab notes on MATLAB? Programming - Algorithm
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/52e98a5e6a9335b3553c29a36bd2a3e7_lab7_8_ode.pdf
 file_size: 131451
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Tools
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

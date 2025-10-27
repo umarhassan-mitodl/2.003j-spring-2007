@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/cd2754d9511c2cb710bdc6a680e634bd_rec02.pdf
 file_size: 115505
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

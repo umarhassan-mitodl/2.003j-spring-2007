@@ -2,8 +2,6 @@
 content_type: page
 description: This section contains recitation notes prepared by Bryan Owens and Frederick
   Jao. These notes are preliminary and should not be used to design satellites.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 ocw_type: CourseSection

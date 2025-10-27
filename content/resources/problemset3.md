@@ -5,8 +5,6 @@ description: 'This resource contains a problem set with problems: Sliding Dumbbe
 file: /courses/2-003j-dynamics-and-control-i-spring-2007/f9d67e0cf303c30efc5a896b37203b8e_problemset3.pdf
 file_size: 596228
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a schedule of topics, overviews, and readings for
   the lab sessions of the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Tools
 ocw_type: CourseSection
